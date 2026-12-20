@@ -10,7 +10,7 @@ def counts(src: str):
     return n, g
 
 
-def human(x, unit):
+def human(x, unit) -> str:
     return f"{x:.3g} {unit}"
 
 
